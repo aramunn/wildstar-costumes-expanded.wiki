@@ -1,3 +1,3 @@
 Welcome to the wildstar-costumes-expanded wiki!
 
-Latest release: none
+Latest release: 11.1.0
